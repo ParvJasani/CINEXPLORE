@@ -1,0 +1,23 @@
+.pvtmovie{
+    display: flex;
+    gap: 20px;
+}
+.pvtdetails{
+    font-size: x-large;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.pvtdetails{
+    /* font-size: larger; */
+    font-family: monospace;
+    color: #c1c1c1;
+}
+.storyline{
+    font-family: monospace;
+    color: #c1c1c1;
+}
+h1{
+    color: #FCCD54;
+}

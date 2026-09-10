@@ -1,0 +1,11 @@
+.pvtmovie{
+    display: flex;
+    gap: 20px;
+}
+.pvtdetails{
+    font-size: x-large;
+}
+body{
+    background-color: black;
+    color: white;
+}

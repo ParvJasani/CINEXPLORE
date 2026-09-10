@@ -1,0 +1,156 @@
+body{
+    background-color: #edf2f3;    
+    /* position: relative; */
+}
+.moviesgenre{
+    display:flex;
+    justify-content: space-between;
+    /* gap: 10px; */
+    background-color:  #575757df;
+}
+.catgory{
+    text-align: center;
+    font-size: large;
+}
+.mname{
+    font-size: x-large;
+    color: black;
+}
+.popularmovies{
+    display: flex;
+    gap: 4px;
+    justify-content: space-between;
+    
+}
+.movie > img{
+    width:fit-content;
+}
+img:hover{
+    transform: scale(1.1);
+}
+img{
+    margin-bottom: 10px;
+    border-radius: 25px;
+    margin: 8px;
+}
+main{
+    color: #c1c1c1;
+    background-color: #f0f5f6;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.movie{
+    background-color:  #575757df;
+    padding: 9px;
+    border: radius 20px; 
+    width: 16.66%;
+    border-radius: 20PX;
+}
+header{
+    background-color: #eff3f4; 
+}
+.upheader{
+    display: flex;
+    border: 1px solid black;
+}
+.rightheader{
+    display: flex;
+    font-size: x-large;
+    gap: 50px;
+    margin-top: 1px;
+    margin-left: 20px;
+    align-self: center;
+    
+}
+.mode{
+    border: 2px solid black;
+    border-radius: 50%;
+    width: 52px;
+    height: 52px;
+}
+a{
+    color:black;
+    text-decoration: none;
+}
+.slink{
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 20px;
+}
+.form{
+    padding-left: 150px;
+    margin-top: 70px;
+
+}
+button{
+    color: black;
+    background-color: #f3f6f7;
+    padding: 5px;
+    padding: 10px;
+    margin-left: 8px;
+}
+h1{
+    color: #e48d0b;
+}
+h3{
+    color: black;
+    
+}
+h5{
+    color: black;
+}
+.welcome{
+    padding-left: 20px;
+}
+h2{
+    color: #e48d0b;
+}
+.slogen{
+    color: black;
+    font-size:medium;
+}
+.searchbox_input {
+    width: 100%;
+    height: 40px;
+    padding: 0 100px 0 20px;
+    border: none;
+    border-radius: 25px;
+    box-sizing: border-box;
+    font-size: 16px;
+    position: sticky;
+    background-color: #575757df;
+}
+.searchbox_button {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    height: 30px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 20px;
+    background-color:#FCCD54;
+    color: black;
+    cursor: pointer;
+    font-size:12px;
+}
+.searchbox{
+    position:sticky;
+    top: 0;
+    z-index: 1000;
+    width: 97%;
+    margin: 10px;
+}
+.searchbox form{
+    position: relative;
+}
+::placeholder{
+    font-size:large ;
+    color: white;
+}
+.headings{
+    color: black;
+    font-size: larger;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}

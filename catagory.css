@@ -1,0 +1,49 @@
+body{
+    color: white;
+    background-color: black;
+}
+.row{
+    display: flex;
+    justify-content:space-between;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+.movie{
+    width: 400px;
+    display: flex;
+    background-color: #575757df;
+    padding-right: 20px;
+    margin-right: 20px;
+    border-radius: 15px;
+    height: 275px;
+    justify-content: space-between;
+}
+img{
+    width: 220px;
+    height: 100%;
+    border-radius: 15px;
+}
+.details{
+    padding-left: 15px;
+}
+.pvtdetails{
+    /* font-size: larger; */
+    font-family: monospace;
+    color: #c1c1c1;
+}
+img:hover{
+    transform: scale(1.1);
+}
+a{
+    font-size: x-large;
+    text-decoration: none;
+    color: #FCCD54;
+}
+.trailer{
+    font-size: large;
+    padding-top: 10px;
+}
+.title{
+    color:#FCCD54;
+}

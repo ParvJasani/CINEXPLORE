@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("movie-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.form-container {
+    width: 600px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    color: #d4af37;
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-spacing: 12px;
+}
+
+td:first-child {
+    width: 35%;
+    color: white;
+    font-weight: bold;
+    vertical-align: top;
+    padding-top: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 11px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #d4af37;
+    color: black;
+}
+
+input[type="reset"] {
+    background-color: #555;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #f0c84b;
+}
+
+input[type="reset"]:hover {
+    background-color: #777;
+}
+
+.button-row {
+    text-align: center;
+    padding-top: 10px;
+}

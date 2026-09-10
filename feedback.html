@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinexplore - Query & Feedback</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Cinexplore</h1>
+        <h2>Query & Feedback Form</h2>
+
+        <form>
+
+            <table>
+
+                <tr>
+                    <td><label for="name">Name:</label></td>
+                    <td>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="type">Type:</label></td>
+                    <td>
+                        <select id="type" name="type">
+                            <option>Movie Query</option>
+                            <option>Website Feedback</option>
+                            <option>Movie Suggestion</option>
+                            <option>Other</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="movie">Movie Name:</label></td>
+                    <td>
+                        <input type="text" id="movie" name="movie"
+                               placeholder="Enter movie name">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="rating">Rating:</label></td>
+                    <td>
+                        <select id="rating" name="rating">
+                            <option>★★★★★ Excellent</option>
+                            <option>★★★★☆ Very Good</option>
+                            <option>★★★☆☆ Good</option>
+                            <option>★★☆☆☆ Average</option>
+                            <option>★☆☆☆☆ Poor</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="message">Your Query / Feedback:</label></td>
+                    <td>
+                        <textarea id="message" name="message"
+                                  placeholder="Write your query or feedback..."></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" class="button-row">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Clear">
+                    </td>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
