@@ -6,75 +6,85 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Movie Explorer</title>
-    <link rel="stylesheet" href="./trial.css">
+    <link rel="stylesheet" href="./movie_explorer_test.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
 </head>
 
 <body class="body">
-    <header class="mainheader">
-        <div class="upheader">
-            <div class="logo"><img src="./home page img/cinexplore.png" height="150px"
-                    width="350px"></div>
-            <div class="rightheader">
-                <div class="slink"><a href="movie_explorer_test.html">Home</a></div>
-                <div class="slink"><a href="#cataloge">Catalogue</a></div>
-                <!-- <div class="slink"><a href="Movie Details">Movie Details</a></div> -->
-                <div class="slink"><a href="about.html">About Us</a></div>
-                <div class="mode"><a href="./darkmovie.html"><img src="./home page img/darkmode.png" height="40px" width="40px"></a></div>
-            </div>
-            <div class="form">
-                <form type="get">
-                    <button>SIGN IN</button>
-                    <button>LOGIN</button>
-                </form>
-            </div>
+    <header class="header">
+        <div class="logo">
+            <img src="./home page img/cinexplore.png" alt="Cinexplore">
         </div>
-        
+
+        <nav class="navbar">
+            <a href="./movie_explorer_test.html" class="active">Home</a>
+            <a href="#popularmovies">Movies</a>
+            <a href="#moviesgenre">Genres</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+        <div class="header-right">
+            <a href="./darkmovie.html"></a>
+            <a href="sign.html" class="signin">Sign In</a>
+            <a href="login.html" class="login">Login</a>
+        </div>
     </header>
+
 
     <main>
         <div>
             <div class="background">
-            <div class="welcome">
-                <div class="firstline"> Welcome to</div>
-                <div class="moviename"><div class="half1">Cine</div><div class="half2">xplore</div></div>
-                <div class="secondline"><Your>Your Next Movie Adventure Awaits.</div>
+                <div class="welcome">
+                    <div class="firstline"> Welcome to</div>
+                    <div class="moviename">
+                        <div class="half1">Cine</div>
+                        <div class="half2">xplore</div>
+                    </div>
+                    <div class="secondline">
+                        <Your>Your Next Movie Adventure Awaits.
+                    </div>
+                </div>
+                <div class="slogen">Discover exciting movies, explore different genres,<br> and find stories that are
+                    waiting to take you on an <br>unforgettable journey.</div>
+                <div class="searchbox">
+                    <form>
+                        <input class="searchbox_input" type="text" placeholder="Search Here To Explore Movies"
+                            method="get"><input class="searchbox_button" type="submit" value="Search"></input>
+                    </input>
+                    </form>
+                </div>
             </div>
-            <div class="slogen">Discover exciting movies, explore different genres,<br> and find stories that are waiting to take you on an <br>unforgettable journey.</div>
-            <div class="searchbox">
-                <form>
-                    <input class="searchbox_input" type="text" placeholder="Search Here To Explore Movies"
-                        method="get"><input class="searchbox_button" type="submit" value="Search"></input>
-                </form>
-            </div>
-        </div>
-        
+
         </div>
         <div class="headings">SELECT GENRES</div>
-        <div class="moviesgenre">
+        <div class="moviesgenre" id="moviesgenre">
             <div class="catgory">
-                <a href="./action.html"><img src="./home page img/actionnew.png" alt="image not genrated" width="170"
+                <a class="genre-link" href="./action.html"><img src="./home page img/actionnew.png"
+                        alt="image not genrated" width="170" height="230"></img></a>
+            </div>
+            <div class="catgory">
+                <a class="genre-link" href="./comedy.html"><img src="./home page img/comedynew.png" width="170"
                         height="230"></img></a>
             </div>
             <div class="catgory">
-                <a href="./comedy.html"><img src="./home page img/comedynew.png" width="170" height="230"></img></a>
+                <a class="genre-link" href="./horror.html"><img src="./home page img/horrornew.png" width="170"
+                        height="230"></img></a>
             </div>
             <div class="catgory">
-                <a href="./horror.html"><img src="./home page img/horrornew.png" width="170" height="230"></img></a>
+                <a class="genre-link" href="./romance.html"><img src="./home page img/romancenew.png" width="170"
+                        height="230"></img></a>
             </div>
             <div class="catgory">
-                <a href="./romance.html"><img src="" width="180" height="150"></img></a>
+                <a class="genre-link" href="./crime.html"><img src="./home page img/crimenew.png" width="170"
+                        height="230"></img></a>
             </div>
             <div class="catgory">
-                <a href="./crime.html"><img src="" width="180" height="150"></img></a>
-            </div>
-            <div class="catgory">
-                <a href="./sciencefriction/science.html"><img src="./sciencefriction/sceincefriction.png" width="180"
-                        height="150"></img></a>
+                <a class="genre-link" href="./science.html"><img
+                        src="./home page img/sciencefrictionnew.png" width="170" height="230"></img></a>
             </div>
         </div>
-        <hr>
         <div class="headings" id="cataloge">ALL POPULAR MOVIES</div>
-        <div class="popularmovies">
+        <div class="popularmovies" id="popularmovies">
             <div class="movie" width="16.66%">
                 <div><a href=".\ACTION/dhurandhar.html" target="_self"><img
                             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAlXd7G6LT5V5mUBF_dWaovd2GB8b-RNtEUUJhCRrbWQ&s=10"
@@ -174,13 +184,13 @@
             <div class="movie" width="16.66%">
                 <div><a href="./ACTION/avtar.html"><img src="home page img\avtar.jpg" height="275"
                             width="180"></img></a></div>
-                <div class="mname">AVATAR:Fire And Ash</div>
+                <div class="mname">AVATAR</div>
                 <div>Genre:Adventure</div>
                 <div>Rating:⭐7.2/10</div>
                 <div>Duration:3h 17min</div>
                 <div>Director:James Cameron</div>
             </div>
-             <div class="movie" width="16.66%">
+            <div class="movie" width="16.66%">
                 <div><a href="./HORROR/annabela.html"><img src="home page img\annabelle.jpg" height="275"
                             width="180"></img></a></div>
                 <div class="mname">ANNABELLE</div>
@@ -193,29 +203,56 @@
         <hr>
         </div>
     </main>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h2 class="footer-logo">CINEXPLORE</h2>
+                <p>
+                    Explore movies, discover new stories,
+                    and find your next movie adventure.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="movie_explorer_test.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./feedback.html">Feedback</a></li>
+                    <li><a href="./about.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Genres</h3>
+                <ul>
+                    <li><a href="./action.html">Action</a></li>
+                    <li><a href="./comedy.html">Comedy</a></li>
+                    <li><a href="./romance.html">Romance</a></li>
+                    <li><a href="./horror.html">Horror</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p>Follow Cinexplore for the latest movie updates.</p>
+
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Cinexplore. All Rights Reserved.</p>
+            <p>Find Your Next Movie Adventure 🎬</p>
+        </div>
+    </footer>
+
 </body>
-<footer>
-    <div class="fotter">
-        <div class="leftfotter">
-            <div class="fottername"><a href="./movie_explorer_test.html"><img src="./home page img/ChatGPT Image Sep 5, 2026, 09_07_14 AM.png" height="100px"
-                width="300px"></a></div>
-        </div>
-    
-    <div class="rightfotter">
-        <ul>
-        <li><div><a href="./about.html">About Us</a></div>
-        <li><div><a href="feedback.html">Feedback</a></div></li>
-        <li><div><a href="./movie_explorer_test.html">Home</a></div></li>
-        <div class="copyright">
-            © 2026 Cinexplore. All Rights Reserved.
-        </div>
-        </ul>
-    </div>
-    <div class="playstore">
-        <img src="./home page img/google-playstore.webp" height="30px">
-        <img src="./home page img/ios-appstore.webp" height="30px"></div>
-    </div>
-    
-</footer>
 
 </html>
